@@ -2,6 +2,7 @@
 
 // Abstract Factory Pattern (Movie Production)
 
+
 class Movie {
 public:
     virtual void createMovie() = 0;
@@ -21,7 +22,6 @@ public:
     virtual ~MusicDirector() {}
 };
 
-// Commercial Production Implementations
 class MassMovie : public Movie {
 public:
     void createMovie() override {
@@ -44,7 +44,6 @@ public:
     }
 };
 
-// Content-Oriented Production Implementations
 class ContentMovie : public Movie {
 public:
     void createMovie() override {

@@ -6,6 +6,7 @@
 class Fan {
 public:
     virtual void update(const string& movieName) = 0;
+    virtual string type() = 0;
     virtual ~Fan() {}
 };
 
@@ -20,6 +21,10 @@ public:
     {
         cout << "MassMovieFan " << name << " got notified: " << movieName << " released!\n";
     }
+    string type()
+    {
+        return "Mass";
+    }
 };
 
 class ContentMovieFan : public Fan {
@@ -32,6 +37,10 @@ public:
     void update(const string& movieName) override
     {
         cout << "ContentMovieFan " << name << " got notified: " << movieName << " released!\n";
+    }
+    string type()
+    {
+        return "Content";
     }
 };
 
@@ -52,7 +61,10 @@ public:
     void notify(const string& movieName) 
     {
         for (auto fan : fans) {
-            fan->update(movieName);
+            if (movieName.find(fan->type()) != std::string::npos)
+            {
+                fan->update(movieName);
+            }
         }
     }
 

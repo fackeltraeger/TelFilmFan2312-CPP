@@ -3,6 +3,7 @@
 
 void produceAndReleaseMovie(ProductionHouseFactory* factory, TeluguMovieRelease* releaseSystem)
 {
+    cout << "\n==================================================================================\n";
 
     Movie* movie = factory->createMovie();
     Hero* hero = factory->createHero();
@@ -11,14 +12,13 @@ void produceAndReleaseMovie(ProductionHouseFactory* factory, TeluguMovieRelease*
     movie->createMovie();
     hero->actingStyle();
     music->musicStyle();
-
+    
     releaseSystem->releaseMovie(movie->getName()); // giving notification to fan's, like movie is released!
 
     delete movie;
     delete hero;
     delete music;
 }
-
 
 
 int main() {
