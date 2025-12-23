@@ -11,8 +11,8 @@
       "RelativeMoniker": "D:0:0:{CD930114-8E81-413E-BACC-70F94537C04D}|ObserverAndFactory.vcxproj|solutionrelative:observer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CD930114-8E81-413E-BACC-70F94537C04D}|ObserverAndFactory.vcxproj|D:\\Refactor_Test\\New folder\\ObserverAndFactory\\FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{CD930114-8E81-413E-BACC-70F94537C04D}|ObserverAndFactory.vcxproj|solutionrelative:FileName.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{CD930114-8E81-413E-BACC-70F94537C04D}|ObserverAndFactory.vcxproj|D:\\Refactor_Test\\New folder\\ObserverAndFactory\\TelMovieFan.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CD930114-8E81-413E-BACC-70F94537C04D}|ObserverAndFactory.vcxproj|solutionrelative:TelMovieFan.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,7 +22,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 13,
+          "SelectedChildIndex": 14,
           "Children": [
             {
               "$type": "Bookmark",
@@ -78,13 +78,26 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TelMovieFan.cpp",
+              "DocumentMoniker": "D:\\Refactor_Test\\New folder\\ObserverAndFactory\\TelMovieFan.cpp",
+              "RelativeDocumentMoniker": "TelMovieFan.cpp",
+              "ToolTip": "D:\\Refactor_Test\\New folder\\ObserverAndFactory\\TelMovieFan.cpp",
+              "RelativeToolTip": "TelMovieFan.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-22T21:04:17.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "factory.h",
               "DocumentMoniker": "D:\\Refactor_Test\\New folder\\ObserverAndFactory\\factory.h",
               "RelativeDocumentMoniker": "factory.h",
               "ToolTip": "D:\\Refactor_Test\\New folder\\ObserverAndFactory\\factory.h",
               "RelativeToolTip": "factory.h",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAEAAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-12-22T20:22:22.768Z",
               "EditorCaption": ""
@@ -97,22 +110,9 @@
               "RelativeDocumentMoniker": "observer.h",
               "ToolTip": "D:\\Refactor_Test\\New folder\\ObserverAndFactory\\observer.h",
               "RelativeToolTip": "observer.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2025-12-22T20:19:24.356Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FileName.cpp",
-              "DocumentMoniker": "D:\\Refactor_Test\\New folder\\ObserverAndFactory\\FileName.cpp",
-              "RelativeDocumentMoniker": "FileName.cpp",
-              "ToolTip": "D:\\Refactor_Test\\New folder\\ObserverAndFactory\\FileName.cpp",
-              "RelativeToolTip": "FileName.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2025-12-22T20:10:33.401Z",
               "EditorCaption": ""
             }
           ]
